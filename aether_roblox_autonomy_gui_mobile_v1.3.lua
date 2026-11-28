@@ -39,7 +39,7 @@ local CONFIG = {
 		URL = "http://192.168.1.16:11434/api/tags", -- server address (chat requests always go to its /api/chat)
 		MODEL = "albara-2.0-4b",
 		TEMPERATURE = 0.6,
-		MAX_TOKENS = 300,        -- max tokens ALBARA may generate per decision
+		MAX_TOKENS = 3000,        -- max tokens ALBARA may generate per decision
 		NUM_CTX = 8192,          -- context window requested from Ollama
 		KEEP_ALIVE = "30m",
 		FORCE_JSON = true,       -- Ollama "format":"json" so replies are parseable
@@ -58,9 +58,9 @@ local CONFIG = {
 	},
 
 	Vision = {
-		RADIUS = 150,             -- studs: how far players/objects are reported
-		MAX_PLAYERS = 6,
-		MAX_OBJECTS = 8,
+		RADIUS = 1500,             -- studs: how far players/objects are reported
+		MAX_PLAYERS = 60,
+		MAX_OBJECTS = 80,
 		RAY_LENGTH = 25,         -- obstacle ray length (8 directions around the character)
 		IMAGE_CAPTURE = nil,     -- optional function() -> base64 PNG string. Roblox has no standard
 		                         -- screenshot API, so this is nil unless you supply one.
